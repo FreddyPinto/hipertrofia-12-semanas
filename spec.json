@@ -1,0 +1,63 @@
+{
+	"kind": "spec",
+	"version": 1,
+	"appName": "Hipertrofia · 12 semanas",
+	"appSlug": "hipertrofia-12-semanas",
+	"audience": "One person tracking a 12-week home hypertrophy routine from their workbook.",
+	"jobs": [
+		"See the 12-week schedule and which sessions are done",
+		"Open each workout and log sets, load, RIR and notes",
+		"Review progression and weekly adherence"
+	],
+	"theme": "modern",
+	"formFactor": "both",
+	"plannedPages": [
+		{
+			"name": "Semanas",
+			"url": "/",
+			"job": "Review 12 weeks and mark each of four sessions as complete; show phases and deload weeks.",
+			"icon": "CalendarDays"
+		},
+		{
+			"name": "Rutinas",
+			"url": "/rutinas",
+			"job": "Find the four weekly workouts and their prescribed exercises by week.",
+			"icon": "Dumbbell"
+		},
+		{
+			"name": "Semana",
+			"url": "/semanas/:id",
+			"parent": "Semanas",
+			"job": "Edit completion, start date, and observations for one week.",
+			"icon": "ClipboardCheck"
+		},
+		{
+			"name": "Upper A",
+			"url": "/upper-a/:id",
+			"parent": "Rutinas",
+			"job": "Edit one Monday exercise's set reps, load, rest, RIR, date and notes.",
+			"icon": "Dumbbell"
+		},
+		{
+			"name": "Lower A",
+			"url": "/lower-a/:id",
+			"parent": "Rutinas",
+			"job": "Edit one Tuesday exercise's set reps, load, rest, RIR, date and notes.",
+			"icon": "Dumbbell"
+		},
+		{
+			"name": "Upper B",
+			"url": "/upper-b/:id",
+			"parent": "Rutinas",
+			"job": "Edit one Thursday exercise's set reps, load, rest, RIR, date and notes.",
+			"icon": "Dumbbell"
+		},
+		{
+			"name": "Lower B",
+			"url": "/lower-b/:id",
+			"parent": "Rutinas",
+			"job": "Edit one Friday exercise's set reps, load, rest, RIR, date and notes.",
+			"icon": "Dumbbell"
+		}
+	]
+}

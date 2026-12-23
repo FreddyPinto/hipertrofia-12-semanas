@@ -1,0 +1,17 @@
+{
+  "name": "hipertrofia-12-semanas",
+  "deploy": {
+    "install": "npm ci",
+    "build": "npm run build",
+    "output_directory": "dist"
+  },
+  "spa_fallback": "/index.html",
+  "backend": {
+    "auth": {
+      "appName": "Hipertrofia 12 semanas",
+      "emailAndPassword": {
+        "enabled": true
+      }
+    }
+  }
+}
